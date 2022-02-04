@@ -4,7 +4,18 @@ Welcome to the `sshexpect` wiki!
 
 This library adapts `pexpect` to work with `asyncssh` and `paramiko`
 
-## `sshexpect.spawn(connection, command, *args, **kw)`
+## Installation 
+```shell
+pip install git+https://github.com/amadxx/sshexpect.git
+```
+
+## `sshexpect.spawn`
+
+### General syntax
+
+```python
+sshexpect.spawn(connection, command, *args, **kw)
+```
 
 ### asyncssh
 
@@ -31,10 +42,4 @@ child = sshexpect.spawn(connection, "bash")
 - `term`: (optional `str`) the terminal type to emulate (for example, `'vt100'`)
 - `width`: (optional `int`) width (in characters) of the terminal screen
 - `height`: (optional `int`) height (in characters) of the terminal screen
-
-
-## Installation 
-```shell
-pip install git+https://github.com/amadxx/sshexpect.git
-```
 
