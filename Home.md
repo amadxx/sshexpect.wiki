@@ -19,19 +19,33 @@ sshexpect.spawn(connection, command, *args, **kw)
 
 ### asyncssh
 
+#### Usage example
+
 ```python
 connection = await asyncssh.connect(...)
 
 child = await sshexpect.spawn(connection, "bash")
+
+await child.expect(...)
+child.sendline(...)
+
+child.terminate()
 ```
 
 ### paramiko
+
+#### Usage example
 
 ```python
 connection = paramiko.SSHClient()
 connection.connect(...)
 
 child = sshexpect.spawn(connection, "bash")
+
+child.expect(...)
+child.sendline(...)
+
+child.terminate()
 ```
 
 #### Arguments
@@ -42,4 +56,6 @@ child = sshexpect.spawn(connection, "bash")
 - `term`: (optional `str`) the terminal type to emulate (for example, `'vt100'`)
 - `width`: (optional `int`) width (in characters) of the terminal screen
 - `height`: (optional `int`) height (in characters) of the terminal screen
+
+
 
