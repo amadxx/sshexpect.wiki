@@ -32,6 +32,20 @@ child.sendline(...)
 child.terminate()
 ```
 
+#### Arguments
+- `connection`: `asyncssh.SSHClientConnection` Object which represents SSH connection (required).
+- `command`: `str` A shell command to execute (required).
+- `bufsize`: `int` Buffer size to use when feeding data from a file to stdin
+- `subsystem`: `str` The name of a remote subsystem to start up.
+- `env`: The  environment variables to set for this session.
+- `send_env`: A list of environment variable names to pull from `os.environ` and set for this session.
+- `term_type`: `str` The terminal type to set for this session.
+- `term_size`: The terminal width and height in characters and optionally the width and height in pixels
+- `encoding`: `str` The Unicode encoding to use for data exchanged on this session.
+- `errors`:  `str` The error handling strategy to apply on Unicode encode/decode
+- `window`: `int` The receive window size for this session
+- `max_pktsize`: `int` The maximum packet size for this session.
+
 ### paramiko
 
 #### Usage example
