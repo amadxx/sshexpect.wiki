@@ -70,6 +70,9 @@ child.terminate()
 - `term`: (optional `str`) the terminal type to emulate (for example, `'vt100'`)
 - `width`: (optional `int`) width (in characters) of the terminal screen
 - `height`: (optional `int`) height (in characters) of the terminal screen
+- `encoding`: `str` The Unicode encoding to use for data exchanged on this session.
+- `errors`:  `str` The error handling strategy to apply on Unicode encode/decode
+
 
 
 
